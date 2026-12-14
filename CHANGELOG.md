@@ -1,5 +1,26 @@
 # Changelog
 
+## [3.0.0](https://github.com/intuiface/intuiface-cdk/compare/v2.3.0...v3.0.0) (2026-12-14)
+
+
+### ⚠ BREAKING CHANGES
+
+* **cli:** the CLI requires Node.js 22 or later.
+
+### Features
+
+* **cli:** customise the webpack config of every item or of one item with `webpack.config.cjs` ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+* **cli:** Enhance CLI with multi-item workspace support ([#119](https://github.com/intuiface/intuiface-cdk/issues/119)) ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+* **cli:** migrate 2.x and 1.x projects to a workspace with `intuiface-cli migrate` ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+* **core:** set the category of a binding converter with `@Converter({ category })` ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+
+
+### Bug Fixes
+
+* **cli:** build projects whose folder path contains spaces ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+* **cli:** build projects whose tsconfig.json sets another `rootDir` than `./src` ([3527f07](https://github.com/intuiface/intuiface-cdk/commit/3527f07642c302c9745167926e5ac11ca7a30d7b))
+* **cli:** describe inherited members and classes used as type or itemType in the .ifd ([#127](https://github.com/intuiface/intuiface-cdk/issues/127)) ([7ec4bb7](https://github.com/intuiface/intuiface-cdk/commit/7ec4bb744e50ab31689ab98dc061eb8a9f6cb90c))
+
 ## [2.3.0](https://github.com/intuiface/intuiface-cdk/compare/v2.2.0...v2.3.0) (2026-11-23)
 
 
